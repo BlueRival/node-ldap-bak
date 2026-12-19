@@ -1,0 +1,23 @@
+{
+  "name": "ldap",
+  "version": "0.8.0",
+  "description": "LDAP for TypeScript: client, server and type generator. Being rebuilt; this version holds no code.",
+  "keywords": [
+    "ldap",
+    "typescript"
+  ],
+  "homepage": "https://bluerival.com/oss/ldap",
+  "bugs": "https://github.com/BlueRival/node-ldap/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlueRival/node-ldap.git"
+  },
+  "license": "MIT",
+  "author": "BlueRival Software",
+  "files": [
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
